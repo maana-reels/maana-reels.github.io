@@ -1,0 +1,119 @@
+:root {
+  --ink: #1c1a17;
+  --muted: #6b655d;
+  --bg: #f7f4ee;
+  --card: #fffdf8;
+  --line: #e4ddd0;
+  --accent: #1f6f5c;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", "Noto Naskh Arabic", "Amiri", system-ui, -apple-system, sans-serif;
+  line-height: 1.85;
+  font-size: 18px;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--line);
+  background: var(--card);
+}
+
+.brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 16px;
+}
+
+.site-header nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.site-header nav a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+}
+
+.hero {
+  padding: 32px 0 8px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  margin: 0 0 8px;
+  color: var(--accent);
+}
+
+.tagline {
+  color: var(--muted);
+  margin: 0;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px 24px;
+  margin: 20px 0;
+}
+
+.card[dir="ltr"] {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+}
+
+h1 { font-size: 1.7rem; margin-top: 0; }
+h2 { font-size: 1.15rem; margin: 22px 0 8px; }
+h1 + h2, h2:first-of-type { margin-top: 8px; }
+
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-inline-start: 22px; }
+li { margin-bottom: 6px; }
+
+.muted { color: var(--muted); font-size: 0.9rem; }
+
+a { color: var(--accent); }
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.site-footer p { margin: 4px 0; }
+
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .card { padding: 18px 16px; border-radius: 12px; }
+  .hero h1 { font-size: 2.1rem; }
+}
